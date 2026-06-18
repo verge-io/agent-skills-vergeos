@@ -1,0 +1,12 @@
+# VergeOS Agent Skills — Codex MCP configuration
+#
+# The VergeOS Docs MCP server is public (no auth required). Codex reads MCP
+# servers from ~/.codex/config.toml (there is no per-project config.toml), so
+# merge the block below into yours, or run:
+#
+#   codex mcp add vergeos-docs --url https://docs.verge.io/~gitbook/mcp
+#
+# See: https://docs.verge.io/connect-via-mcp
+
+[mcp_servers.vergeos-docs]
+url = "https://docs.verge.io/~gitbook/mcp"

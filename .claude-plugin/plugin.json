@@ -1,0 +1,12 @@
+{
+  "name": "vergeos",
+  "description": "VergeOS Agent Skills: diagnostics, infrastructure management, and training skills for hyperconverged virtualization support.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Verge.io"
+  },
+  "homepage": "https://github.com/verge-io/vergeos-agent-skills",
+  "repository": "https://github.com/verge-io/vergeos-agent-skills",
+  "license": "Apache-2.0",
+  "keywords": ["vergeos", "virtualization", "hyperconverged", "support", "diagnostics", "vsan", "infrastructure"]
+}

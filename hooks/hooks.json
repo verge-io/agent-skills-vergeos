@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n  VergeOS Agent Skills\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n\\n  Quick Commands:\\n    /vergeos:resolve [issue]   - Fast pattern matching\\n    /vergeos:explain [topic]   - Concept explanations\\n\\n  Infrastructure: /vergeos:vrg\\n  Training:       /vergeos:teach-me  /vergeos:quiz-me\\n  Diagnostics:    /vergeos:diag [path]\\n\\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\\n'"
+          }
+        ]
+      }
+    ]
+  }
+}
