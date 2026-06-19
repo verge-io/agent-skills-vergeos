@@ -1,8 +1,8 @@
 # VergeOS Agent Skills
 
-An AI-powered technical support agent for [VergeOS](https://verge.io), a
-hyperconverged virtualization platform. Ships as a **Claude Code plugin** and as
-**OpenAI Codex CLI** artifacts from a single source of skills.
+An AI technical-support toolkit for [VergeOS](https://verge.io), a private cloud
+operating system. One shared set of skills, usable as a **Claude Code plugin** or
+as **OpenAI Codex CLI** artifacts.
 
 ## What's Included
 
@@ -26,20 +26,20 @@ No API token is required — the VergeOS Docs MCP server is public.
 Add the Verge.io marketplace, then install the `vergeos` plugin:
 
 ```bash
-claude plugin marketplace add verge-io/vergeos-agent-skills
+claude plugin marketplace add verge-io/agent-skills-vergeos
 claude plugin install vergeos@verge-io
 ```
 
 Or from inside an interactive Claude Code session:
 
 ```
-/plugin marketplace add verge-io/vergeos-agent-skills
+/plugin marketplace add verge-io/agent-skills-vergeos
 /plugin install vergeos@verge-io
 ```
 
 The plugin bundles its own `.mcp.json`, so the VergeOS Docs MCP server connects
 automatically — no extra setup. (Local checkout for development: `claude plugin
-marketplace add /path/to/vergeos-agent-skills`.)
+marketplace add /path/to/agent-skills-vergeos`.)
 
 ### Codex CLI
 
