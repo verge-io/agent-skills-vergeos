@@ -44,10 +44,10 @@ marketplace add /path/to/agent-skills-vergeos`.)
 
 ### Grok Bot / Cursor
 
-The Cursor marketplace already lists this repo as **`vergeos`** (6 skills + the
-VergeOS Docs MCP connector). The in-tree `.cursor-plugin/plugin.json` manifest
-points at the existing `skills/` directories and `.mcp.json` — no duplicated
-skill bodies, and no extra token.
+The Cursor marketplace lists this plugin as **`vergeos`** (display title
+**VergeOS**; 6 skills + the VergeOS Docs MCP connector). The in-tree
+`.cursor-plugin/plugin.json` manifest points at the existing `skills/`
+directories and `.mcp.json` — no duplicated skill bodies, and no extra token.
 
 **Cursor** — open **Customize** in the sidebar, or browse the
 [Cursor Marketplace](https://cursor.com/marketplace). Search for `vergeos`,
@@ -63,15 +63,11 @@ ln -s /path/to/agent-skills-vergeos ~/.cursor/plugins/local/vergeos
 Then restart Cursor, or run **Developer: Reload Window**. See
 [Test plugins locally](https://cursor.com/docs/plugins.md#test-plugins-locally).
 
-**Grok Bot** — sign in with the same Cursor account. Open **Settings → Plugins**
-(or **Plugins** in the sidebar), search **Marketplace** for `vergeos`, and
-confirm it under **Installed**. Type `/` in the desktop composer to reference a
-skill. See [Connect plugins](https://cursor.com/help/grok-bot/connect-plugins.md)
-and [Skills and routines](https://docs.x.ai/grok-bot/skills-routines-and-automations).
+A Grok Bot assistant on the same Cursor account can install the marketplace
+listing `vergeos`.
 
 Teams can import this GitHub repo from **Dashboard → Plugins → Add Marketplace
-→ Import from Repo**. A Cursor team admin may need to enable the plugin if it
-shows as disabled.
+→ Import from Repo**.
 
 > **Not available on Grok Bot / Cursor:** the `diag` parallel diagnostic-bundle
 > analysis relies on subagent fan-out, which those clients don't support the
@@ -110,9 +106,8 @@ automatically when Codex runs in this directory. Available on Codex: `resolve`,
 | `/vergeos:quiz-me [module]` | Interactive training quizzes |
 
 > Skill commands are namespaced `/vergeos:<skill>` in Claude Code. On Codex,
-> invoke them by name (e.g. `resolve`) or in natural language. On Grok Bot /
-> Cursor, type `/` and the skill name (e.g. `/resolve`) or ask in natural
-> language.
+> invoke them by name (e.g. `resolve`) or in natural language. On Cursor, type
+> `/` and the skill name (e.g. `/resolve`) or ask in natural language.
 
 ## Setup & Usage
 
