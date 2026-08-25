@@ -1,0 +1,16 @@
+{
+  "name": "vergeos",
+  "displayName": "VergeOS",
+  "description": "VergeOS Agent Skills: diagnostics, infrastructure management, and training skills for VergeOS, the private cloud operating system.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Verge.io"
+  },
+  "homepage": "https://github.com/verge-io/agent-skills-vergeos",
+  "repository": "https://github.com/verge-io/agent-skills-vergeos",
+  "license": "Apache-2.0",
+  "keywords": ["vergeos", "virtualization", "hyperconverged", "support", "diagnostics", "vsan", "infrastructure"],
+  "logo": "assets/logo.png",
+  "skills": "skills",
+  "mcpServers": ".mcp.json"
+}
